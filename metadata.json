@@ -1,0 +1,5 @@
+{
+  "name": "Athen Unisex Gym",
+  "description": "A premium fitness center in Enayam, Tamil Nadu, featuring modern equipment and expert trainers.",
+  "requestFramePermissions": ["geolocation"]
+}
